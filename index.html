@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deandre Harris — Real Estate</title>
+  <meta name="description" content="Deandre Harris — Real Estate Agent. Helping you buy, sell, and invest with confidence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="brand">
+        <span class="brand__mark">DH</span>
+        <span class="brand__name">Deandre&nbsp;Harris</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#featured">Featured</a>
+        <a href="#listings">Listings</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="btn btn--sm">Get in touch</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__overlay"></div>
+    <div class="container hero__inner">
+      <p class="eyebrow">LICENSED REAL ESTATE AGENT</p>
+      <h1 class="hero__title">Find a home<br />you'll love coming back to.</h1>
+      <p class="hero__sub">Deandre Harris helps buyers, sellers, and investors make confident moves in today's market — with honest guidance from first showing to closing day.</p>
+      <div class="hero__cta">
+        <a href="#listings" class="btn btn--gold">View Listings</a>
+        <a href="#featured" class="btn btn--ghost">▶ &nbsp;Watch Property Tour</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><span class="stat__num">$XXM+</span><span class="stat__label">In sales volume</span></div>
+        <div class="stat"><span class="stat__num">XXX</span><span class="stat__label">Homes closed</span></div>
+        <div class="stat"><span class="stat__num">X yrs</span><span class="stat__label">Serving the area</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROPERTY ($1.4M + video) -->
+  <section class="section section--dark" id="featured">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">FEATURED LISTING</p>
+        <h2 class="section__title section__title--light">The Hillcrest Estate</h2>
+      </div>
+
+      <div class="featured">
+        <div class="featured__media">
+          <video class="featured__video" poster="assets/hero-home.jpg"
+                 autoplay muted loop playsinline controls preload="metadata">
+            <source src="assets/property-tour.mp4" type="video/mp4" />
+            Your browser doesn't support video.
+          </video>
+          <span class="featured__tag">▶ Property Tour</span>
+        </div>
+
+        <div class="featured__info">
+          <p class="featured__price">$1,400,000</p>
+          <h3 class="featured__addr">1428 Hillcrest Drive</h3>
+          <p class="featured__loc">Prestige Hills · Anytown, ST</p>
+          <ul class="specs specs--light">
+            <li><strong>5</strong> Beds</li>
+            <li><strong>6</strong> Baths</li>
+            <li><strong>6,200</strong> sqft</li>
+          </ul>
+          <p class="featured__desc">An architectural masterpiece blending stone, warm wood, and floor-to-ceiling glass. Resort-style grounds, designer finishes throughout, and a chef's kitchen built for entertaining. Luxury living, redefined.</p>
+
+          <div class="thumbs">
+            <img class="thumb" src="assets/interior-living.jpg" alt="Living room" data-full="assets/interior-living.jpg" data-caption="Great room with floor-to-ceiling windows" />
+            <img class="thumb" src="assets/interior-kitchen.jpg" alt="Kitchen" data-full="assets/interior-kitchen.jpg" data-caption="Chef's kitchen with marble waterfall island" />
+          </div>
+
+          <a href="#contact" class="btn btn--gold">Schedule a Private Tour</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED LISTINGS -->
+  <section class="section" id="listings">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--dark">ON THE MARKET</p>
+        <h2 class="section__title">More featured properties</h2>
+        <p class="section__lead">A selection of homes ready for their next owner. Click any photo to take a closer look, then reach out for a private showing.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card">
+          <div class="card__photo" data-full="assets/listing-modern.jpg" data-caption="456 Oakwood Drive — $0,000,000">
+            <img src="assets/listing-modern.jpg" alt="Modern luxury home" />
+            <span class="badge">For Sale</span>
+          </div>
+          <div class="card__body">
+            <p class="card__price">$000,000</p>
+            <h3 class="card__title">456 Oakwood Drive</h3>
+            <p class="card__meta">Anytown, ST 00000</p>
+            <ul class="specs">
+              <li><strong>4</strong> Beds</li>
+              <li><strong>3</strong> Baths</li>
+              <li><strong>3,400</strong> sqft</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__photo" data-full="assets/listing-traditional.jpg" data-caption="789 Riverside Court — $0,000,000">
+            <img src="assets/listing-traditional.jpg" alt="Traditional luxury home" />
+            <span class="badge badge--gold">New</span>
+          </div>
+          <div class="card__body">
+            <p class="card__price">$000,000</p>
+            <h3 class="card__title">789 Riverside Court</h3>
+            <p class="card__meta">Anytown, ST 00000</p>
+            <ul class="specs">
+              <li><strong>5</strong> Beds</li>
+              <li><strong>4</strong> Baths</li>
+              <li><strong>4,100</strong> sqft</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__photo" data-full="assets/listing-contemporary.jpg" data-caption="12 Vista Lane — $0,000,000">
+            <img src="assets/listing-contemporary.jpg" alt="Contemporary luxury home" />
+            <span class="badge">For Sale</span>
+          </div>
+          <div class="card__body">
+            <p class="card__price">$000,000</p>
+            <h3 class="card__title">12 Vista Lane</h3>
+            <p class="card__meta">Anytown, ST 00000</p>
+            <ul class="specs">
+              <li><strong>4</strong> Beds</li>
+              <li><strong>4</strong> Baths</li>
+              <li><strong>3,800</strong> sqft</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section--alt" id="about">
+    <div class="container about">
+      <div class="about__photo"></div>
+      <div class="about__text">
+        <p class="eyebrow eyebrow--dark">ABOUT DEANDRE</p>
+        <h2 class="section__title">Your advocate in every deal.</h2>
+        <p>Real estate is more than transactions — it's one of the biggest decisions you'll ever make. Deandre Harris brings sharp market knowledge, straight-talking advice, and relentless negotiation to every client he works with.</p>
+        <p>Whether you're a first-time buyer, growing into more space, or building an investment portfolio, you'll have a partner who listens first and protects your interests at every step.</p>
+        <ul class="checks">
+          <li>Local market expertise &amp; pricing strategy</li>
+          <li>Skilled negotiation that protects your bottom line</li>
+          <li>Clear communication from offer to closing</li>
+          <li>A trusted network of lenders, inspectors &amp; contractors</li>
+        </ul>
+        <a href="#contact" class="btn btn--dark">Work with Deandre</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--dark">HOW I CAN HELP</p>
+        <h2 class="section__title">Services</h2>
+      </div>
+      <div class="grid grid--3">
+        <div class="service">
+          <div class="service__icon">🔑</div>
+          <h3>Buying</h3>
+          <p>From your first tour to the keys in your hand — find the right home at the right price, without the guesswork.</p>
+        </div>
+        <div class="service">
+          <div class="service__icon">📈</div>
+          <h3>Selling</h3>
+          <p>Strategic pricing, professional marketing, and strong negotiation to sell faster and for more.</p>
+        </div>
+        <div class="service">
+          <div class="service__icon">🏘️</div>
+          <h3>Investing</h3>
+          <p>Identify cash-flowing properties and build long-term wealth with data-driven guidance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section--navy" id="testimonials">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">CLIENT REVIEWS</p>
+        <h2 class="section__title section__title--light">What clients are saying</h2>
+      </div>
+      <div class="grid grid--3">
+        <blockquote class="quote">
+          <p>"Deandre made our first home purchase feel easy. He explained every step and fought hard to get us a great price."</p>
+          <footer>— The Johnson Family</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>"Sold our house above asking in under two weeks. His marketing and pricing strategy were spot on."</p>
+          <footer>— Marcus &amp; Tia R.</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>"Professional, responsive, and genuinely cared about what we wanted. I've already referred two friends."</p>
+          <footer>— Priya S.</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--alt" id="contact">
+    <div class="container contact">
+      <div class="contact__info">
+        <p class="eyebrow eyebrow--dark">GET IN TOUCH</p>
+        <h2 class="section__title">Let's find your next move.</h2>
+        <p>Ready to buy, sell, or just have questions? Reach out and Deandre will get back to you within one business day.</p>
+        <ul class="contact__list">
+          <li><span>📞</span> <a href="tel:+15555555555">(555) 555-5555</a></li>
+          <li><span>✉️</span> <a href="mailto:deandre@example.com">deandre@example.com</a></li>
+          <li><span>📍</span> Anytown, ST &mdash; serving the greater metro area</li>
+        </ul>
+      </div>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required placeholder="Your name" />
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@email.com" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="intent">I'm interested in</label>
+          <select id="intent" name="intent">
+            <option>Buying a home</option>
+            <option>Selling my home</option>
+            <option>Investing</option>
+            <option>Just have a question</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me a little about what you're looking for…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--gold btn--full">Send Message</button>
+        <p class="form__note" id="formNote" hidden>Thanks! Your message is ready — connect a form service to deliver it (see README).</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="brand brand--footer">
+        <span class="brand__mark">DH</span>
+        <span class="brand__name">Deandre Harris</span>
+      </div>
+      <p class="footer__tag">Real Estate Agent · Buy · Sell · Invest</p>
+      <p class="footer__legal">© <span id="year"></span> Deandre Harris. All rights reserved. · Equal Housing Opportunity.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
+    <figure class="lightbox__fig">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
